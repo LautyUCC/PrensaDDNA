@@ -1,0 +1,84 @@
+{
+  "version": "ddna-frontera-news-v1",
+  "source_id": "ddna-news-centro-de-vida-frontera-20261215",
+  "source_url": "https://drive.google.com/drive/folders/1l6L7S-TRDBoDTif1ivrAgAtOKg41MAY9?usp=drive_link",
+  "source_document_url": "https://docs.google.com/document/d/14vwUxS-1d42jF50US98R6Xexo6LjngcaZCTe9JsF8Vo/edit",
+  "title": "Centro de vida: una agenda de trabajo que trasciende los límites jurisdiccionales",
+  "slug": "centro-de-vida-una-agenda-de-trabajo-que-trasciende-los-limites-jurisdiccionales",
+  "publication_date": "2026-12-15",
+  "date_policy": "user_confirmed_today_2026-12-15",
+  "content": "<p>En la ciudad de <strong>Frontera, provincia de Santa Fe</strong>, se llevó adelante la <strong>Primera Mesa de Agenda y Trabajo Territorial “El centro de vida de niñas, niños y adolescentes en ciudades fronterizas”</strong>, un encuentro interjurisdiccional que reunió a autoridades y equipos de Córdoba y Santa Fe para abordar las problemáticas que atraviesan a niñas, niños y adolescentes en localidades limítrofes.</p>\n<p>La jornada se desarrolló a partir de las recomendaciones formuladas en la <strong>Observación Conjunta sobre Territorialidad y Centro de Vida</strong>, elaborada por las Defensorías de los Derechos de Niñas, Niños y Adolescentes de Córdoba y Santa Fe, con el propósito de promover respuestas articuladas que garanticen el acceso y el ejercicio de derechos, más allá de los límites administrativos de cada provincia.</p>\n<p>El encuentro estuvo presidido por <strong>Juan Cruz Giménez</strong>, defensor de Niñas, Niños y Adolescentes de Santa Fe; <strong>Georgina Tavella</strong>, autoridad a cargo de la Defensoría de Córdoba; <strong>Julia Reartes</strong>, secretaria de Niñez, Adolescencia y Familia de Córdoba; y <strong>Mauricio Vaschetto</strong>, secretario de Políticas Sociales de la Municipalidad de San Francisco.</p>\n<h2>Salud mental y acceso a la justicia: dos ejes prioritarios</h2>\n<p>Durante la mesa de trabajo se abordaron dos temáticas centrales: <strong>la salud mental y el acceso a la justicia de niñas, niños y adolescentes</strong> que viven en ciudades y localidades ubicadas en zonas fronterizas.</p>\n<p>El intercambio permitió compartir experiencias, identificar desafíos comunes y reflexionar sobre la necesidad de fortalecer los mecanismos de articulación entre organismos e instituciones de ambas provincias.</p>\n<p>Participaron <strong>equipos y trabajadores de los servicios locales de niñez, áreas de salud y educación, equipos de las Secretarías de Niñez, Adolescencia y Familia y representantes de ambas defensorías</strong>, con presencia de referentes de San Francisco, Frontera, Josefina, Morteros y Rafaela.</p>\n<h2>Una agenda de trabajo compartida</h2>\n<p>La jornada recuperó las propuestas de la Observación Conjunta como punto de partida para avanzar en una agenda interjurisdiccional que permita mejorar las respuestas institucionales ante situaciones que involucran a chicas y chicos.</p>\n<p>En territorios donde la vida cotidiana, los vínculos familiares y el acceso a servicios se desarrollan entre distintas jurisdicciones, resulta fundamental <strong>fortalecer la coordinación entre los organismos responsables de garantizar sus derechos</strong>.</p>\n<p>Este primer encuentro permitió comenzar a delinear una agenda de trabajo compartida con proyección hacia 2027, orientada a profundizar la articulación territorial y promover intervenciones integrales.</p>\n<p><strong>El centro de vida de niñas, niños y adolescentes debe ser el punto de partida para garantizar sus derechos, evitando que los límites jurisdiccionales se conviertan en barreras para su protección y el acceso a servicios esenciales.</strong></p>",
+  "sources": [
+    {
+      "path": "content/media/centro-de-vida-frontera/Novedad Frontera.docx",
+      "sha256": "9b7dbe28ecc4e0ed29c5ce8f82c69c95a6951ae114049f33594e6bbe5c26244f",
+      "size": 8464
+    }
+  ],
+  "featured": {
+    "path": "content/media/centro-de-vida-frontera/FOTOS/PORTADA - Novedad web.png",
+    "sha256": "ee0d5bfc3baecf2290c24798395d6f447a1bb8273504455aa6c64214833ec63b",
+    "size": 2067889
+  },
+  "gallery": [
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/1.png",
+      "sha256": "c78a5a9f7da82fa8355db50d77fcfdf42d83cc7717db1a5157c7ba27ce8c2f14",
+      "size": 2628251
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/2.png",
+      "sha256": "cbc1b4ff7bf67c98ce35de3353f09ec18d1c32cf4afd34460cddcb8679ba3151",
+      "size": 2405287
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/3.png",
+      "sha256": "e2e189b2b210914b3c3654620850cc4d9a21668d880b09f880b8eb31dfc3e831",
+      "size": 2952548
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/4.png",
+      "sha256": "7ec2bc9f656efb12f194b7b67957c9db4232110df4a3fd3c56062a0f98337e94",
+      "size": 2991025
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/5.png",
+      "sha256": "7351f2baa8c899a56b2d1623c3929eb4676c8a84968eb87a26bd7271ad737bd6",
+      "size": 2919886
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/6.png",
+      "sha256": "a1742ed7f26a89cabee3ba30c40bf23667884ad33d011b32c674ad0d6a05d78c",
+      "size": 2877685
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/7.png",
+      "sha256": "7ad36fe4b1e02fd080ad9484add838d4f05e3b393ab51309ea499fcc53ecd807",
+      "size": 2801652
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/8.png",
+      "sha256": "3ab1bd511568cb3465cda9cc3d1a1cfbfb0263e2ab3274d6979c5d1a66109130",
+      "size": 2824467
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/9.png",
+      "sha256": "60ca96127b43aac78eb7116d05466b01dbeee0468636a2292493269c0dd645c1",
+      "size": 2709808
+    },
+    {
+      "path": "content/media/centro-de-vida-frontera/FOTOS/10.png",
+      "sha256": "2c4c3e03beda3a62d4b597bfcc9845e87266335cee2c00703f7c59af4346915e",
+      "size": 2757492
+    }
+  ],
+  "carousel": false,
+  "classification": {
+    "post_tag": "novedad",
+    "category": "novedades"
+  },
+  "editorial_instructions": [
+    "FOTOS",
+    "No se indica carrusel; galería estática en orden 1–10."
+  ]
+}

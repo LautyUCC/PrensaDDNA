@@ -30,7 +30,8 @@
  hyphens: auto;
  overflow-wrap: break-word;
 }
-.news-article--distincion-muna-20261209 .entry-content p {
+.news-article--distincion-muna-20261209 .entry-content p,
+.news-article--frontera-20261215 .entry-content p {
  text-align: justify;
  text-align-last: start;
  hyphens: auto;
